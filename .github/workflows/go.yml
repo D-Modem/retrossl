@@ -12,10 +12,13 @@ jobs:
   test:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-      - uses: actions/setup-go@v5
+      - uses: actions/checkout@v6
+      - uses: actions/setup-go@v7
         with:
           go-version-file: go.mod
+          # The module has no dependencies and no go.sum, so there is
+          # nothing to cache. Without this, setup-go gives a warning.
+          cache: false
       - name: gofmt
         run: test -z "$(gofmt -l .)"
       - run: go vet ./...
