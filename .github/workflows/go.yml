@@ -1,3 +1,5 @@
+# The jobs are in the shared workflows of D-Modem/.github (go.yml,
+# go-downstream.yml). Their headers list the inputs.
 name: Go
 
 on:
@@ -9,17 +11,8 @@ permissions:
   contents: read
 
 jobs:
-  test:
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v6
-      - uses: actions/setup-go@v7
-        with:
-          go-version-file: go.mod
-          # The module has no dependencies and no go.sum, so there is
-          # nothing to cache. Without this, setup-go gives a warning.
-          cache: false
-      - name: gofmt
-        run: test -z "$(gofmt -l .)"
-      - run: go vet ./...
-      - run: go test -race ./...
+  go:
+    uses: D-Modem/.github/.github/workflows/go.yml@main
+    with:
+      # (no go.sum: no module cache)
+      cache: false
