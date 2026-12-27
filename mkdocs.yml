@@ -1,0 +1,12 @@
+INHERIT: .site/mkdocs-base.yml
+# The retrossl site, https://d-modem.github.io/retrossl/: the README and docs/ with
+# the shared theme and workflow of brand (docs/sites.md of brand). The site is
+# built from a copy of docs/ (.site/docs), with the README as the home page.
+site_name: D-Modem retrossl
+site_description: "SSL 2.0, SSL 3.0 and TLS 1.0 for old clients, in Go. Part of the D-Modem suite"
+site_url: https://d-modem.github.io/retrossl/
+repo_url: https://github.com/D-Modem/retrossl
+repo_name: D-Modem/retrossl
+docs_dir: .site/docs
+extra:
+  repo: retrossl

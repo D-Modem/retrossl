@@ -1,12 +1,12 @@
-# Documentation style: ASD-STE100 Simplified Technical English
+# Documentation style: Simplified Technical English
 
-All technical documentation in the D-Modem project uses ASD-STE100
-Simplified Technical English (STE). This guide gives the rules that we use.
+All technical documentation in the D-Modem project uses Simplified
+Technical English (STE). This guide gives the rules that we use.
 It applies to READMEs, the `docs/` folders, wikis, specifications, design
 documents, protocol write-ups, CONTRIBUTING files (except legal text) and
 technical notes in the project files.
 
-The official source is the ASD-STE100 specification (Issue 9) and its
+The official source is the STE specification (Issue 9) and its
 dictionary. If this guide and the specification are different, use the
 specification. You can get the specification free of charge from
 <https://www.asd-ste100.org>.
@@ -57,6 +57,8 @@ Do not change these items. Copy them exactly:
 10. Do not use slang, idioms, contractions ("can't", "it's") or Latin
     abbreviations ("e.g.", "i.e.", "etc."). Write "for example", "that is",
     "and other items".
+11. Refer to the standard only as "Simplified Technical English" or "STE".
+    Do not write its document number.
 
 ### Common replacements
 
@@ -140,3 +142,11 @@ then the risk:
 - Is there a word with "-ing", a phrasal verb or a contraction?
 - Are code, commands and identifiers exactly the same as before?
 - Did you keep legal text and third-party text unchanged?
+
+## 9. READMEs and details files
+
+1. Write the README as a short summary for users. Tell what the program
+   does, who it is for and how to start.
+2. Put technical information in a details file in `docs/`, for example
+   `docs/<topic>-details.md`. Add a link to it from the README.
+3. Do not mix the summary and the technical information.
