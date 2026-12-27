@@ -1,0 +1,19 @@
+# The site of this repository on GitHub Pages, built with the shared theme
+# and workflow of brand (docs/sites.md of brand). A pull request builds the
+# site. A push to main deploys it.
+name: Pages
+on:
+  push:
+    branches: [main]
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+concurrency:
+  group: pages-${{ github.ref }}
+  cancel-in-progress: true
+jobs:
+  site:
+    uses: D-Modem/brand/.github/workflows/site.yml@main
